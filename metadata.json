@@ -1,0 +1,5 @@
+{
+  "name": "District Data Master Dashboard",
+  "description": "A comprehensive monitoring tool for district managers to analyze daily data processing across 14 districts with AI-powered trend analysis and insights.",
+  "requestFramePermissions": []
+}
